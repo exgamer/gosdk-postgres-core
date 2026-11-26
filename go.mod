@@ -1,11 +1,11 @@
 module github.com/exgamer/gosdk-postgres-core
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/DATA-DOG/go-sqlmock v1.5.2
-	github.com/exgamer/gosdk-core v1.3.0
-	github.com/exgamer/gosdk-db-core v1.4.0
+	github.com/exgamer/gosdk-core v1.3.1
+	github.com/exgamer/gosdk-db-core v1.4.1
 	github.com/jackc/pgx/v5 v5.11.0
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/gorm v1.31.2
